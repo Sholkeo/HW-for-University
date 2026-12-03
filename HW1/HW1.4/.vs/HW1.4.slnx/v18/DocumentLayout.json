@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alena\\source\\repos\\HW1\\HW1.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{224993C8-5D8F-4E0C-871B-CFEAD8CB9F5E}|HW1.4.vcxproj|C:\\Users\\alena\\source\\repos\\HW1\\HW1.4\\Source4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{224993C8-5D8F-4E0C-871B-CFEAD8CB9F5E}|HW1.4.vcxproj|solutionrelative:Source4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source4.cpp",
+              "DocumentMoniker": "C:\\Users\\alena\\source\\repos\\HW1\\HW1.4\\Source4.cpp",
+              "RelativeDocumentMoniker": "Source4.cpp",
+              "ToolTip": "C:\\Users\\alena\\source\\repos\\HW1\\HW1.4\\Source4.cpp",
+              "RelativeToolTip": "Source4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T20:51:41.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

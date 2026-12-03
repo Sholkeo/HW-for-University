@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "HW4.2\\x64\\Debug\\Source14.cpp.obj.dt.obj",
+            "outputs": [
+                "HW4.2\\x64\\Debug\\Source14.cpp.obj.dt.module.json",
+                "HW4.2\\x64\\Debug\\Source14.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
